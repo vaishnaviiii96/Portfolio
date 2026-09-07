@@ -121,7 +121,9 @@
                     Shipped 3 production platforms.<br>Provisioned Serverless AWS APIs.
                 </h2>
                 <p class="intro-text">
-                    I'm a generalist software engineer focused on resilient backend architecture and Infrastructure-as-Code. I build end-to-end full-stack systems and accelerate workflows using AI coding assistants.
+                    I'm a generalist software engineer focused on resilient backend architecture and
+                    Infrastructure-as-Code. I build end-to-end full-stack systems and accelerate workflows using AI
+                    coding assistants.
                 </p>
                 <div class="hero-cta-row">
                     <a href="#projects" class="cta-primary" id="hero-view-projects">View Projects</a>
@@ -211,7 +213,8 @@
                         <div class="project-number">01</div>
                         <div>
                             <h3 class="project-title">Serverless Notes API</h3>
-                            <p class="project-tagline">Cloud-native REST API provisioned entirely via Infrastructure-as-Code.</p>
+                            <p class="project-tagline">Cloud-native REST API provisioned entirely via
+                                Infrastructure-as-Code.</p>
                         </div>
                     </div>
                     <div class="project-action-btns">
@@ -242,14 +245,20 @@
                         <div class="narrative-icon"><i data-lucide="cloud"></i></div>
                         <div>
                             <h4>Infrastructure-as-Code</h4>
-                            <p>Provisioned a serverless REST API entirely via Terraform, using on-demand billing to avoid manual resource management. Automated deployment with a GitHub Actions pipeline running <code>terraform plan</code> on pull requests and <code>apply</code> on merge to main.</p>
+                            <p>Provisioned a serverless REST API entirely via Terraform, using on-demand billing to
+                                avoid manual resource management. Automated deployment with a GitHub Actions pipeline
+                                running <code>terraform plan</code> on pull requests and <code>apply</code> on merge to
+                                main.</p>
                         </div>
                     </div>
                     <div class="narrative-block">
                         <div class="narrative-icon"><i data-lucide="shield-check"></i></div>
                         <div>
                             <h4>Least-Privilege Security</h4>
-                            <p>Implemented least-privilege IAM at two layers: a Lambda execution role scoped to exact DynamoDB resource ARNs, and a custom-scoped deploy policy restricting the CI/CD user to only project-named resources. Validated the full CRUD flow end-to-end against the live API Gateway endpoint.</p>
+                            <p>Implemented least-privilege IAM at two layers: a Lambda execution role scoped to exact
+                                DynamoDB resource ARNs, and a custom-scoped deploy policy restricting the CI/CD user to
+                                only project-named resources. Validated the full CRUD flow end-to-end against the live
+                                API Gateway endpoint.</p>
                         </div>
                     </div>
                 </div>
@@ -348,7 +357,10 @@
                         <div class="narrative-icon"><i data-lucide="test-tube"></i></div>
                         <div>
                             <h4>Testing & Reliability</h4>
-                            <p>Wrote <strong>113 unit and integration tests</strong> (65 backend with Jest/Supertest, 48 frontend with Vitest/React Testing Library). This comprehensive test suite uncovered and fixed a critical production bug in the request validation middleware that would have caused API crashes on invalid input.</p>
+                            <p>Wrote <strong>113 unit and integration tests</strong> (65 backend with Jest/Supertest, 48
+                                frontend with Vitest/React Testing Library). This comprehensive test suite uncovered and
+                                fixed a critical production bug in the request validation middleware that would have
+                                caused API crashes on invalid input.</p>
                         </div>
                     </div>
                     <div class="narrative-block">
@@ -359,7 +371,8 @@
                                 <strong>728ms cold</strong>. I built a Redis-ready caching layer with automatic
                                 in-memory fallback — cache hits dropped to <strong>&lt;1ms, a 99.9% reduction</strong>.
                                 Deployed to Render with a GitHub Actions CI pipeline on every push, rate-limited to
-                                handle production traffic reliably.</p>
+                                handle production traffic reliably.
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -667,7 +680,8 @@
                             <p>Reduced manual moderation overhead to near-zero while maintaining feed safety. The core
                                 feed endpoint, despite the complex underlying database queries, sustains an
                                 <strong>average response time of ~84ms</strong>. The entire stack is continuously
-                                deployed to Render via GitHub Actions.</p>
+                                deployed to Render via GitHub Actions.
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -691,7 +705,8 @@
                                     to ensure the model returned deterministic, parsable JSON responses (e.g.,
                                     <code>{"approved": false, "reason": "..."}</code>). I implemented circuit breakers
                                     in the middleware to default to an "under review" queue if the LLM API experienced
-                                    timeouts or rate limits.</p>
+                                    timeouts or rate limits.
+                                </p>
                             </div>
                             <div class="case-section">
                                 <h4>Authentication & Security</h4>
@@ -700,6 +715,179 @@
                                     For password resets, I utilized 256-bit cryptographically secure random tokens
                                     rather than basic OTPs, implementing anti-enumeration mechanisms on the user-check
                                     endpoints.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROJECT 5: ON8 Email Scheduler -->
+            <div class="project-feature reveal" id="project-on8-email">
+                <div class="project-feature-header">
+                    <div class="project-meta">
+                        <div class="project-number">05</div>
+                        <div>
+                            <h3 class="project-title">Email Scheduler</h3>
+                            <p class="project-tagline">Production-grade bulk email scheduling platform with BullMQ,
+                                Redis, PostgreSQL &amp; Elasticsearch.</p>
+                        </div>
+                    </div>
+                    <div class="project-action-btns">
+                        <a href="https://github.com/vaishnaviiii96" target="_blank" rel="noopener"
+                            class="proj-btn proj-btn-outline" id="on8-github-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-github">
+                                <path
+                                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                                <path d="M9 18c-4.51 2-5-2-7-2" />
+                            </svg> GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="tech-badges" style="margin-top: 1.5rem;">
+                    <span class="badge badge-blue">Next.js 15</span>
+                    <span class="badge badge-green">Express</span>
+                    <span class="badge badge-green">TypeScript</span>
+                    <span class="badge badge-red">BullMQ</span>
+                    <span class="badge badge-red">Redis</span>
+                    <span class="badge badge-purple">PostgreSQL</span>
+                    <span class="badge badge-purple">Prisma</span>
+                    <span class="badge badge-yellow">Elasticsearch</span>
+                    <span class="badge badge-gray">Docker Compose</span>
+                    <span class="badge badge-gray">Slack API</span>
+                    <span class="badge badge-gray">Nodemailer</span>
+                </div>
+
+                <div class="project-stat-callouts">
+                    <div class="stat-callout stat-callout-blue">
+                        <span class="callout-num">1000+</span>
+                        <span class="callout-label">Bulk emails<br><small>zero job loss on restart</small></span>
+                    </div>
+                    <div class="stat-callout stat-callout-violet">
+                        <span class="callout-num">5-step</span>
+                        <span class="callout-label">Job processor<br><small>idempotent, race-safe</small></span>
+                    </div>
+                    <div class="stat-callout stat-callout-teal">
+                        <span class="callout-num">Atomic</span>
+                        <span class="callout-label">Rate limiting<br><small>Redis INCR per UTC hour</small></span>
+                    </div>
+                    <div class="stat-callout stat-callout-orange">
+                        <span class="callout-num">Real-time</span>
+                        <span class="callout-label">Slack alerts<br><small>on every rate-limit hit</small></span>
+                    </div>
+                </div>
+
+                <div class="project-narrative">
+                    <div class="narrative-block">
+                        <div class="narrative-icon"><i data-lucide="alert-circle"></i></div>
+                        <div>
+                            <h4>The Problem</h4>
+                            <p>Sending bulk email campaigns reliably is deceptively hard. You need to schedule thousands
+                                of messages, respect per-sender hourly rate limits, survive server crashes without
+                                resending or losing jobs, and give operators real-time visibility into what the queue is
+                                doing — all without blocking the API or wasting worker threads.</p>
+                        </div>
+                    </div>
+                    <div class="narrative-block">
+                        <div class="narrative-icon"><i data-lucide="wrench"></i></div>
+                        <div>
+                            <h4>What I Built</h4>
+                            <p>A full-stack email scheduling platform: a Next.js 15 dashboard (rich-text compose, CSV
+                                bulk upload, image attachments, send-later presets, Elasticsearch search) backed by an
+                                Express + BullMQ worker pipeline. Each email is persisted to PostgreSQL <em>before</em>
+                                being enqueued, so a crash between the two is always recoverable. A startup reconciler
+                                re-enqueues any jobs missing from Redis on every boot. The 5-step worker enforces
+                                idempotency, per-sender hourly limits via atomic Redis <code>INCR</code>, and a
+                                min-delay check — all without thread-blocking sleeps.</p>
+                        </div>
+                    </div>
+                    <div class="narrative-block">
+                        <div class="narrative-icon"><i data-lucide="zap"></i></div>
+                        <div>
+                            <h4>Impact</h4>
+                            <p>Rate-limited jobs are automatically rescheduled to the next UTC hour with a Slack
+                                notification fired to the operator — <strong>zero manual intervention</strong>. Redis
+                                AOF
+                                persistence means BullMQ jobs survive Redis restarts too. The system handles 1000+
+                                recipient campaigns with configurable concurrency (<code>WORKER_CONCURRENCY</code>) and
+                                gracefully degrades when Elasticsearch is unavailable, never blocking sends.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tradeoffs-teaser">
+                    <strong>Trade-offs:</strong> Used fixed UTC-hour rate-limit windows (single Redis
+                    <code>INCR</code> + TTL) instead of a rolling 60-minute window (sorted set) — simpler and
+                    consistent across workers, at the cost of a burst at the hour boundary. Attachments stored as
+                    Base64 in Postgres for demo simplicity; production would stream to S3.
+                </div>
+
+                <div class="case-study-wrapper">
+                    <button class="case-study-toggle" id="case-study-btn-on8" aria-expanded="false">
+                        <i data-lucide="book-open"></i>
+                        Read the technical case study
+                        <i data-lucide="chevron-down" class="toggle-chevron"></i>
+                    </button>
+                    <div class="case-study-panel" id="case-study-panel-on8" aria-hidden="true">
+                        <div class="case-study-content">
+                            <div class="case-section">
+                                <h4>How Scheduling &amp; Persistence Work</h4>
+                                <p>For each recipient <code>i</code>, the backend computes
+                                    <code>scheduledAt = startTime + i × delay</code> and writes an
+                                    <code>EmailJob</code> row to Postgres <em>before</em> calling BullMQ. This
+                                    "write-first" pattern is the idempotency anchor: if the process crashes after the
+                                    DB write but before Redis confirms the job, the startup reconciler detects the
+                                    orphaned row and re-enqueues it using the same stable <code>cuid()</code>
+                                    key. BullMQ deduplicates by <code>jobId = email-{idempotencyKey}</code>, so
+                                    double-execution is always a no-op.
+                                </p>
+                            </div>
+                            <div class="case-section">
+                                <h4>Delayed-Reschedule vs. Sleep</h4>
+                                <p>When a job arrives too soon (min-delay check) or exceeds the hourly cap, it is
+                                    re-enqueued as a new delayed BullMQ job rather than sleeping inside the worker. With
+                                    5 concurrent workers all processing the same sender, sleeping would waste 5 slots
+                                    simultaneously. Delayed-reschedule releases the slot instantly and lets BullMQ fire
+                                    the retry at exactly the right moment — the correct approach under high
+                                    concurrency.</p>
+                                <div class="arch-diagram">
+                                    <div class="arch-node arch-client">Job arrives at worker</div>
+                                    <div class="arch-arrow">→</div>
+                                    <div class="arch-node arch-middleware">Rate limit check (Redis INCR)</div>
+                                    <div class="arch-branch">
+                                        <div class="arch-branch-item">
+                                            <div class="arch-node arch-hit">Under limit<br><small>→ send via Ethereal
+                                                    SMTP</small></div>
+                                        </div>
+                                        <div class="arch-branch-divider">or</div>
+                                        <div class="arch-branch-item">
+                                            <div class="arch-node arch-miss">Over limit<br><small>DECR + re-enqueue next
+                                                    hour</small></div>
+                                            <div class="arch-arrow-down">↓</div>
+                                            <div class="arch-node arch-store">Slack alert fired</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="case-section">
+                                <h4>Architecture Decisions &amp; Trade-offs</h4>
+                                <ul class="case-list">
+                                    <li><strong>Auth:</strong> NextAuth JWT + Express <code>jsonwebtoken.verify</code>
+                                        avoids cross-origin cookie complexity. Token cannot be revoked before 7-day
+                                        expiry — acceptable for a demo, a token blocklist would be needed in
+                                        production.</li>
+                                    <li><strong>Elasticsearch degradation:</strong> ES being down never blocks
+                                        scheduling or sending. Search returns <code>{ degraded: true }</code> — the
+                                        queue keeps running even if the search index is unavailable.</li>
+                                    <li><strong>Bull Board:</strong> The live queue dashboard is public (no auth) for
+                                        demo/review. Production deployments should protect it with an API key or IP
+                                        allowlist.</li>
+                                    <li><strong>Multiple senders:</strong> One default sender is auto-created per user
+                                        on signup. Additional senders can be added via the From dropdown in
+                                        Compose.</li>
+                                </ul>
                             </div>
                         </div>
                     </div>
@@ -865,7 +1053,9 @@
                             <div class="tc-bullet"><i data-lucide="arrow-right"></i><span>Traced and fixed 3 separate
                                     production failures solo: SMTP outage, Cloudinary file persistence, and
                                     proxy-disabled rate limiting</span></div>
-                            <div class="tc-bullet"><i data-lucide="arrow-right"></i><span>Authored technical documentation (setup guides, API references, architecture overviews) across all 3 platforms for onboarding and maintenance</span></div>
+                            <div class="tc-bullet"><i data-lucide="arrow-right"></i><span>Authored technical
+                                    documentation (setup guides, API references, architecture overviews) across all 3
+                                    platforms for onboarding and maintenance</span></div>
                         </div>
                         <div class="tc-tag-row">
                             <span class="tc-tag">Node.js</span>
