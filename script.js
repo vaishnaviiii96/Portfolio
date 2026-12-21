@@ -51,14 +51,11 @@ window.addEventListener('scroll', () => {
 // Reveal on scroll (IntersectionObserver)
 // ==========================================
 const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
+    let visibleIndex = 0;
+    entries.forEach((entry) => {
         if (entry.isIntersecting) {
-            // Stagger siblings within same parent
-            const siblings = entry.target.parentElement.querySelectorAll('.reveal');
-            let delay = 0;
-            siblings.forEach((sib, idx) => {
-                if (sib === entry.target) delay = idx * 80;
-            });
+            const delay = Math.min(visibleIndex * 80, 320);
+            visibleIndex++;
             setTimeout(() => {
                 entry.target.classList.add('visible');
             }, delay);
@@ -66,8 +63,8 @@ const revealObserver = new IntersectionObserver((entries) => {
         }
     });
 }, {
-    threshold: 0.1,
-    rootMargin: '0px 0px -40px 0px'
+    threshold: 0.02,
+    rootMargin: '0px 0px -20px 0px'
 });
 
 document.querySelectorAll('.reveal').forEach(el => {
